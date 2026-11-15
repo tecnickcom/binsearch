@@ -81,7 +81,7 @@ prepare()
 
 setup(
     name="binsearch",
-    version="10.0.3.0",
+    version="10.0.4.0",
     keywords=("binsearch"),
     description="Binsearch Bindings for Python",
     long_description=read("README.md"),
