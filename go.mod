@@ -2,7 +2,7 @@ module github.com/tecnickcom/binsearch
 
 go 1.24
 
-toolchain go1.27.3
+toolchain go1.27.4
 
 require github.com/stretchr/testify v1.12.1
 
